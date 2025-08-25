@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">semana01_formulario</string>
+    <string-array name="categorias_array">
+        <item>Seleccione una categoría</item>
+        <item>Electrónica</item>
+        <item>Ropa</item>
+        <item>Hogar</item>
+        <item>Juguetes</item>
+    </string-array>
+</resources>
